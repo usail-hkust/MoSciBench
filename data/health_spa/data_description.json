@@ -1,0 +1,66 @@
+{
+    "id": 2,
+    "domain": "Medical Informatics",
+    "overall_description": "This dataset is a multimodal collection of physiological and environmental signals, designed to explore the relationships between indoor ambient conditions and individuals' physiological responses. It includes simultaneous and continuous recordings of electrodermal activity, cardiac activity, and various environmental parameters (such as light, temperature, humidity, pressure, air quality, and particulate matter) from human participants under controlled experimental scenarios. The dataset supports research on environmental risk classification for cardiac health and estimation of physiological indicators using ambient environment signals, facilitating advancements in context-aware health monitoring and proactive well-being interventions.",
+    "modalities": "multimodal timeseries",
+    "datasets": [
+        {
+            "name": "subject_physiological_environmental_data.csv",
+            "dataset_description": "A multimodal timeseries dataset containing synchronized physiological measurements and environmental parameters from individual participants, capturing real-time variations under controlled indoor scenarios.",
+            "columns": [
+                {
+                    "name": "Skin Resistance",
+                    "description": "A physiological parameter reflecting electrodermal activity, which indicates stress or arousal levels. Measured through the Grove Galvanic Skin Response (GSR) sensor affixed to participants' fingers."
+                },
+                {
+                    "name": "Light",
+                    "description": "Ambient light intensity measured in lux using the VEML7700 sensor, capturing variations in indoor lighting conditions (range: 0 to ~120,000 lux)."
+                },
+                {
+                    "name": "Nr.particles0.3",
+                    "description": "Count of airborne particles with diameters exceeding 0.3 micrometers, measured by the PLANTOWER PMS5003 sensor, contributing to air quality assessment."
+                },
+                {
+                    "name": "Nr.particles0.5",
+                    "description": "Count of airborne particles with diameters exceeding 0.5 micrometers, measured by the PLANTOWER PMS5003 sensor, reflecting fine particulate matter levels in the indoor environment."
+                },
+                {
+                    "name": "Nr.particles1.0",
+                    "description": "Count of airborne particles with diameters exceeding 1.0 micrometer, measured by the PLANTOWER PMS5003 sensor, part of the air quality evaluation metrics."
+                },
+                {
+                    "name": "Temperature",
+                    "description": "Indoor ambient temperature measured in degrees Celsius using the Bosch BME680 sensor, with a control accuracy of ±1 °C in the experimental chamber."
+                },
+                {
+                    "name": "Humidity",
+                    "description": "Relative humidity in the indoor environment, measured as a percentage using the Bosch BME680 sensor, with a control accuracy of ±3% in the experimental chamber."
+                },
+                {
+                    "name": "Pressure",
+                    "description": "Barometric pressure measured in hectopascals (hPa) using the Bosch BME680 sensor, capturing atmospheric pressure variations in the indoor environment."
+                },
+                {
+                    "name": "IAQ",
+                    "description": "Indoor Air Quality index derived from volatile organic compound (VOC) detection by the Bosch BME680 sensor, reflecting overall air quality conditions."
+                },
+                {
+                    "name": "Sound",
+                    "description": "Ambient sound levels measured in decibels (dBA) using the Bosch iNVH mobile application, capturing noise variations in the indoor environment."
+                },
+                {
+                    "name": "Heart Rate",
+                    "description": "A vital cardiovascular health indicator, derived from raw electrocardiogram (ECG) data recorded by the Maxim Integrated MAX30001 evaluation kit, reflecting the number of heartbeats per minute."
+                },
+                {
+                    "name": "Subject",
+                    "description": "Identifier for the participant in the study, representing individual participants from the cohort of 14 individuals with diverse demographic characteristics."
+                },
+                {
+                    "name": "Relative_Index",
+                    "description": "An index variable potentially representing relative time or sequence within the experimental scenario, aiding in temporal alignment of measurements."
+                }
+            ]
+        }
+    ]
+}
