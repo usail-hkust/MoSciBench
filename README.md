@@ -17,6 +17,10 @@
   <a href="#repository-layout-brief"><img src="https://img.shields.io/badge/Project-Structure-orange?style=for-the-badge" alt="Project Structure"></a>
   &nbsp;&nbsp;
   <a href="#data-information"><img src="https://img.shields.io/badge/Data-Overview-red?style=for-the-badge" alt="Data Overview"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/usail-hkust/MoSciBench/stargazers"><img src="https://img.shields.io/github/stars/usail-hkust/MoSciBench?style=for-the-badge" alt="Stars"></a>
+  &nbsp;&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=usail-hkust&repo=MoSciBench&style=for-the-badge" alt="Profile views">
 </p>
 
 A practical benchmark framework for multimodal scientific discovery.
