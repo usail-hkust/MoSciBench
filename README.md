@@ -70,7 +70,7 @@ python MoSciBench/scripts/utils/download_data.py health_spa
 
 ## Dataset Access
 
-The datasets are also available for direct download at [Google Drive](https://drive.google.com/drive/folders/1gqJVzxa9nGZ7NC-MVN6VBhS1kL9BxJPb?usp=sharing).
+The datasets are also available for direct download at [Google Drive](https://drive.google.com/drive/folders/1dQ6gShqq-cMVuaEd1nRufn1VVBWU7w_j).
 ## Quick Start (Baseline)
 - Single run:
 ```bash
